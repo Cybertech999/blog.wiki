@@ -12,4 +12,7 @@
 * Set up a WSL development environment: 해당 문서 참조해서 설치된 ubuntu 시작  
   https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password  
   https://www.wsgvet.com/ubuntu/160  
+  > 에러메세지  
+  `WslRegisterDistribution failed with error: 0x800701bc 
+   Error: 0x800701bc WSL 2 requires an update to its kernel component. For information please visit https://aka.ms/wsl2kernel`
 *
