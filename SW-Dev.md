@@ -10,4 +10,6 @@
 * ubuntu 설치는 Microsoft Store에서 쉽게 할 수 있으나, 회사 IT admin에 의해 막혀 있으므로, 별도 다운로드 실행  
   https://docs.microsoft.com/en-us/windows/wsl/install-manual
 * Set up a WSL development environment: 해당 문서 참조해서 설치된 ubuntu 시작  
-  https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password
+  https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password  
+  https://www.wsgvet.com/ubuntu/160  
+*
