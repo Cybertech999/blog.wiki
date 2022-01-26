@@ -21,6 +21,6 @@
   https://docs.microsoft.com/en-us/windows/wsl/install-manual  
   https://docs.microsoft.com/en-us/windows/terminal/  
   https://github.com/microsoft/terminal/blob/main/README.md  
-  설치참조: https://blog.naver.com/rinjyu/222594544445  
+  설치 및 설정 참조: https://blog.naver.com/asa4209/222115527345 https://blog.naver.com/rinjyu/222594544445  
   파일 다운로드 후 Powershell에서 명령어 실행 `Add-AppxPackage Microsoft.WindowsTerminal_<versionNumber>.msixbundle`  
 *
