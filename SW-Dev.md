@@ -4,5 +4,5 @@
 * ubuntu 설치
 * Windows Power Shell 또는 cmd에서 bash/wsl 입력하면 linux모드로 변경. 종료는 exit 명령어.
 * WSL을 WSL2로 업데이트
-  > Powershell에서 명령어 실행 `wsl --set-default-version 2`
+  > Powershell에서 명령어 실행</br> `wsl --set-default-version 2`
   > 에러 메세지 발생 "Please enable the Virtual Machine Platform Windows feature and ensure virtualization is enabled in the BIOS."
