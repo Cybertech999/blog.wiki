@@ -14,5 +14,6 @@
   https://www.wsgvet.com/ubuntu/160  
   > 에러메세지  
   `WslRegisterDistribution failed with error: 0x800701bc 
-   Error: 0x800701bc WSL 2 requires an update to its kernel component. For information please visit https://aka.ms/wsl2kernel`
-*
+   Error: 0x800701bc WSL 2 requires an update to its kernel component. For information please visit https://aka.ms/wsl2kernel`  
+   Download the Linux kernel update package 로 해결 (이것도 앞에 가이드에 있는 스텝인데, 안하고 넘어갔었음)
+* ubuntu: kongja99/J00~!
