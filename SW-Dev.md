@@ -7,7 +7,7 @@
   > Powershell에서 명령어 실행 `wsl --set-default-version 2`  
     에러 메세지 발생 "Please enable the Virtual Machine Platform Windows feature and ensure virtualization is enabled in the BIOS."  
     Turn Windows Features on or off 후 Virtual Machine Platform 활성화하는 것을 이전 단계에 안해서 발생. 이 단계 거치니 업데이트 정상 완료  
-* ubuntu 설치는 Microsoft Store에서 쉽게 할 수 있으나, 회사 IT admin에 의해 막혀 있으므로, 별도 다운로드 실행  
+* ubuntu 설치는 Microsoft Store에서 가능하나, 회사 정책상 사용 못하므로, 별도 다운로드 실행  
   https://docs.microsoft.com/en-us/windows/wsl/install-manual
 * Set up a WSL development environment: 해당 문서 참조해서 설치된 ubuntu 시작  
   https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password  
