@@ -54,9 +54,10 @@ NetNews	nntp	119
 
 ### Windows에서 Oracle ODBC 설정
 https://www.oracle.com/database/technologies/releasenote-odbc-ic.html  
+참고: https://blog.naver.com/yug311861/222576602658  
 * 파일 다운로드  
-https://www.oracle.com/database/technologies/instant-client/winx64-64-downloads.html  
-※ Basic Package(또는 Basic Light Package) 다운로드, 그 아래 'ODBC Package' 다운로드  
+  https://www.oracle.com/database/technologies/instant-client/winx64-64-downloads.html  
+  ※ Basic Package(또는 Basic Light Package) 다운로드, 그 아래 'ODBC Package' 다운로드  
 * 압축해제  
   단, 위 두 파일을 같은 폴더에 해제한다. (C:\PGM\Oracle_ODBC)
 * 설치파일 실행  
