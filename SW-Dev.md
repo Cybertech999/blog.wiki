@@ -58,12 +58,12 @@ https://www.oracle.com/database/technologies/releasenote-odbc-ic.html
 https://www.oracle.com/database/technologies/instant-client/winx64-64-downloads.html  
 ※ Basic Package(또는 Basic Light Package) 다운로드, 그 아래 'ODBC Package' 다운로드  
 * 압축해제  
-  단, 위 두 파일을 같은 폴더에 해제한다.
+  단, 위 두 파일을 같은 폴더에 해제한다. (C:\PGM\Oracle_ODBC)
 * 설치파일 실행  
   odbc_install.exe 실행  
 * Path 추가
   환경 변수 >> 시스템 변수 >> Path 에 위 경로를 추가한다  
   (참고: https://blog.naver.com/wayfater/221836987018 )  
 * 환경변수 생성  
-  TNS_ADMIN 생성하여 경로 추가 ( C:\Oracle\product\11.2.0\client_1\network\admin )  
+  TNS_ADMIN 생성하여 경로 추가 (C:\PGM\Oracle_ODBC)  
   ※ 단, tnsnames.ora 파일이 존재해야 한다.  
