@@ -62,6 +62,8 @@ https://www.oracle.com/database/technologies/instant-client/winx64-64-downloads.
 * 설치파일 실행  
   odbc_install.exe 실행  
 * Path 추가
-  환경 변수 >> 시스템 변수 >> Path 에 위 경로를 추가한다 (참고: https://blog.naver.com/wayfater/221836987018 )  
+  환경 변수 >> 시스템 변수 >> Path 에 위 경로를 추가한다  
+  (참고: https://blog.naver.com/wayfater/221836987018 )  
 * 환경변수 생성  
-  TNS_ADMIN 생성하여 경로 추가 ( C:\Oracle\product\11.2.0\client_1\network\admin ) ※ 단, tnsnames.ora 파일이 존재해야 한다.  
+  TNS_ADMIN 생성하여 경로 추가 ( C:\Oracle\product\11.2.0\client_1\network\admin )  
+  ※ 단, tnsnames.ora 파일이 존재해야 한다.  
