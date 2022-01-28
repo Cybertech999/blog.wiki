@@ -36,7 +36,7 @@
 1024 ~ 49151: Registered Port, 잘알려져있지 않은 프로그램들이 사용  
 49152 ~ 65535: 동적포트(Dynamic Port), 서버가 클라이언트 식별시 사용  
 * 일반적인 포트 번호  
-프로토콜	명령어	포트번호  
+프로토콜	| 명령어	 | 포트번호  
 Echo	echo	7  
 Daytime	daytime	13  
 File Transfer	ftp	21/20  
