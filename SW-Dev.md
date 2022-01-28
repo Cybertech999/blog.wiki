@@ -48,3 +48,6 @@ Trivial File Transfer	tftp	69
 Finger	finger	79  
 HyperText transfer	http	80/84/8000  
 NetNews	nntp	119  
+
+### VI Editor 명령어
+[VI 에디터 명령어 정리표](https://terms.naver.com/entry.naver?docId=4125944&cid=59321&categoryId=59321&expCategoryId=59321)
