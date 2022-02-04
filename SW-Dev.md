@@ -68,3 +68,6 @@ https://www.oracle.com/database/technologies/releasenote-odbc-ic.html
 * 환경변수 생성  
   TNS_ADMIN 생성하여 경로 추가 (C:\PGM\Oracle_ODBC)  
   ※ 단, tnsnames.ora 파일이 존재해야 한다.  
+
+### Oracle 쿼리
+https://blog.naver.com/poi7055/222635251680
