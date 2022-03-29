@@ -71,3 +71,6 @@ https://www.oracle.com/database/technologies/releasenote-odbc-ic.html
 
 ### Oracle 쿼리
 https://blog.naver.com/poi7055/222635251680
+
+### DBeaver Tibero 드라이버 추가
+https://blog.naver.com/sisosw/221562085589
