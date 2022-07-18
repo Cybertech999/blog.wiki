@@ -62,7 +62,7 @@ https://www.oracle.com/database/technologies/releasenote-odbc-ic.html
   단, 위 두 파일을 같은 폴더에 해제한다. (C:\PGM\Oracle_ODBC)
 * 설치파일 실행  
   odbc_install.exe 실행  
-* Path 추가
+* Path 추가  
   환경 변수 >> 시스템 변수 >> Path 에 위 경로를 추가한다  
   (참고: https://blog.naver.com/wayfater/221836987018 )  
 * 환경변수 생성  
