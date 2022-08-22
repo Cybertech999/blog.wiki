@@ -74,3 +74,6 @@ https://blog.naver.com/poi7055/222635251680
 
 ### DBeaver Tibero 드라이버 추가
 https://blog.naver.com/sisosw/221562085589
+
+### Unix 서버 하위폴더 용량 확인
+$ du -h --max-depth=1
