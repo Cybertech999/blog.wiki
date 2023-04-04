@@ -1,4 +1,4 @@
-###HIVE 쿼리 - 행을 열로 변환(피벗팅), 문자형을 숫자형으로 변환
+## HIVE 쿼리 - 행을 열로 변환(피벗팅), 문자형을 숫자형으로 변환
 select a.*, b.model_year, b.series_name, b.trim_name, b.hmc_model_cd from
 (select vin, 
     sum(case when month = 1 then cast(replace(data, ',' ,'') as float) end) as december,
