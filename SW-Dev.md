@@ -91,3 +91,12 @@ du -sh * : 한단계 서브 디렉토리 기준으로 보여줌
 
 ### CentOS 프로세스 확인(ps) 및 죽이기(kill) 명령어
 * https://121202.tistory.com/45
+
+### VS Code Remote Development 환경 구성
+* Remote Development using SSH https://code.visualstudio.com/docs/remote/ssh
+* Remote Development Tips and Tricks https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client
+
+### gitlab 작업하기 
+* gitlab에서 작업하기 https://www.bearpooh.com/54
+* vs code with gitlab https://talkit.tistory.com/728
+
